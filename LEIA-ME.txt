@@ -1,0 +1,11 @@
+AULA 10 - BARREFERTAS
+1. Inicie Apache e MySQL no XAMPP.
+2. Copie a pasta barrefertas para C:\xampp\htdocs.
+3. Abra http://localhost/phpmyadmin e importe banco.sql na aba Importar do servidor.
+4. Abra http://localhost/barrefertas/.
+5. Cadastre um usuário de teste e faça login com e-mail e senha.
+6. Crie uma oferta. No campo foto, informe uma URL de imagem (http ou https).
+7. Clique na foto para ver detalhes e comentar. Cadastre duas ofertas e dois comentários para conferir a ordem.
+8. Apague um comentário e uma oferta de sua autoria. Ao apagar uma oferta, seus comentários também são removidos.
+9. Clique em Sair e confira se não é possível cadastrar ofertas ou comentar sem login.
+Código acadêmico local, não destinado à publicação em produção.
